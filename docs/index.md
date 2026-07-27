@@ -1,3 +1,5 @@
+# Introduction
+
 ## Introduction
 
 The Sailor Hat WiFi Gateway (SH-wg) allows you to connect WiFi devices to your boat's NMEA 2000 network.
